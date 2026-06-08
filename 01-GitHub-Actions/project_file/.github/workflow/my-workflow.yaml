@@ -13,3 +13,8 @@ jobs:
     steps:
       - name: Final Step
         run: echo "Hello from Job 2"
+  job-3:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Final Step
+        run: echo "Hello from Job 3"
